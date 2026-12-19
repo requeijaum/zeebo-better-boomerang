@@ -139,8 +139,7 @@ Esta investigação alimentou o suporte ao receptor Boomerang real no emulador
 [ZeebxTeam/zeebx-emu](https://github.com/ZeebxTeam/zeebx-emu): leitura via hidraw, ativação,
 escala de 45,3 contagens/g, filtro/histerese para calibração e a UI "Modo Boomerang Real". O PR
 com a implementação está em
-[requeijaum/zeebx-emu — real-boomerang-support](https://github.com/ZeebxTeam/zeebx-emu/pulls)
-(link direto atualizado no PR).
+[ZeebxTeam/zeebx-emu — PR #156](https://github.com/ZeebxTeam/zeebx-emu/pull/156).
 
 ## Relatório completo
 
