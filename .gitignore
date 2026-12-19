@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Capturas: arquivos de coordenação temporários do helper root
+captures/**/STOP
+captures/**/control/start
+captures/**/control/stop
+
+# Editores / sistema
+.DS_Store
+*.swp

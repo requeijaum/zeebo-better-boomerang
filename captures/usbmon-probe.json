@@ -1,0 +1,19 @@
+{
+  "hidraw": {
+    "written": -1,
+    "error": "[Errno 110] Connection timed out"
+  },
+  "control": {
+    "returned": -1,
+    "error": "USBError(16, 'Resource busy')"
+  },
+  "mon_path": "/sys/kernel/debug/usb/usbmon/3u",
+  "bus": "3",
+  "hidraw_path": "/dev/hidraw1",
+  "phase1_payload_lines": [],
+  "phase1_control_lines": [
+    "ffff8d684e5fc6c0 3575016105 S Co:3:064:0 s 21 09 0278 0000 0007 7 = 78000300 000000"
+  ],
+  "phase2_payload_lines": [],
+  "phase2_control_lines": []
+}
